@@ -1,0 +1,24 @@
+# easelife-apps.github.io: one robots.txt for every project site under this domain.
+
+# AI training and AI answer crawlers: nothing here.
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: OAI-SearchBot
+User-agent: ClaudeBot
+User-agent: Claude-Web
+User-agent: anthropic-ai
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: PerplexityBot
+User-agent: Bytespider
+User-agent: Meta-ExternalAgent
+User-agent: Amazonbot
+User-agent: cohere-ai
+User-agent: Diffbot
+Disallow: /
+
+# Everyone else (search engines): the landing pages yes, the legal pages with personal contact details no.
+User-agent: *
+Disallow: /listing-xray/privacy.html
+Disallow: /svitlo/privacy.html
